@@ -6,7 +6,7 @@ LIC_FILES_CHKSUM = "\
 "
 
 PR = "r0"
-PV = "1.1.13"
+PV = "1.1.14"
 
 SRC_URI = " \
             git://github.com/JUMO-GmbH-Co-KG/embedded-compositor.git;protocol=https;nobranch=1 \
@@ -22,7 +22,7 @@ SRC_URI = " \
             file://${BPN}-widgetcenterclient.service \
            "
 
-SRCREV = "a49c707719545f0b8a9d17fef26ada8131a0c0bc"
+SRCREV = "e19951576815ebf435143add4fe63c7ded97b728"
 
 S = "${WORKDIR}/git"
 
